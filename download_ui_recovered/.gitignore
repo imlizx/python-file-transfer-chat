@@ -1,0 +1,10 @@
+# Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+
+# 本机恢复资料、手动测试数据和未完成下载
+/analysis_tools/
+/artifacts/
+/download_check_dojwrm8y/
+.download-*.part
